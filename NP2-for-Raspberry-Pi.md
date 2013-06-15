@@ -1,4 +1,4 @@
-Raspbian 上で（X 無しで）動く PC-9801 エミュレータ [Neko Project II](http://www.yui.ne.jp/np2/) です。
+Raspbian 上で動く PC-9801 エミュレータ [Neko Project II](http://www.yui.ne.jp/np2/) です。
 [Dispmanx バックエンドの SDL](https://github.com/vanfanel/SDL12-kms-dispmanx) を使うことを想定しています。
 
 NP2 の SDL 版をベースに、以下のような変更を加えています。
@@ -11,6 +11,7 @@ NP2 の SDL 版をベースに、以下のような変更を加えています�
 
         $ git clone https://github.com/vanfanel/SDL12-kms-dispmanx.git
         $ cd SDL12-kms-dispmanx
+        $ export CFLAGS="-I/opt/vc/include/interface/vmcs_host/linux"
         $ ./MAC_ConfigureDISPMANX.sh
         $ make && sudo make install
 
