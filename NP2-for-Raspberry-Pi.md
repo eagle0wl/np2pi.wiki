@@ -12,7 +12,6 @@ NP2 の SDL 版をベースに、以下のような変更を加えています�
         $ sudo apt-get install libasound2-dev
         $ git clone https://github.com/vanfanel/SDL12-kms-dispmanx.git
         $ cd SDL12-kms-dispmanx
-        $ export CFLAGS="-I/opt/vc/include/interface/vmcs_host/linux"
         $ ./MAC_ConfigureDISPMANX.sh
         $ make && sudo make install
 
