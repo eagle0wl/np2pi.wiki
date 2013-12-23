@@ -7,7 +7,14 @@ NP2 の SDL 版をベースに、以下のような変更を加えています�
 * 日本語キーボード対応
 
 ### ビルド方法
-1. SDL12-kms-dispmanx のインストール
+1. ファームウェアの更新
+
+   2013-11-07 以降のバージョンが必要です（たぶん）。
+
+        $ sudo apt-get install rpi-update
+        $ sudo rpi-update
+
+2. SDL12-kms-dispmanx のインストール
 
         $ sudo apt-get install libasound2-dev
         $ git clone https://github.com/vanfanel/SDL12-kms-dispmanx.git
@@ -15,14 +22,14 @@ NP2 の SDL 版をベースに、以下のような変更を加えています�
         $ ./MAC_ConfigureDISPMANX.sh
         $ make && sudo make install
 
-2. SDL_ttf のインストール
+3. SDL_ttf のインストール
 
         $ wget http://www.libsdl.org/projects/SDL_ttf/release/SDL_ttf-2.0.11.tar.gz
         $ tar xzf SDL_ttf-2.0.11.tar.gz
         $ cd SDL_ttf-2.0.11
         $ ./configure && make && sudo make install
 
-3. np2pi のコンパイル
+4. np2pi のコンパイル
 
         $ git clone https://github.com/irori/np2pi.git
         $ cd np2pi/sdl
