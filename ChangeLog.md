@@ -8,6 +8,6 @@ $ /opt/retropie/emulators/np2pi/np2 ~/bio_100%.hdi
 
 以下のコードは正常起動します。
 $ cd /opt/retropie/emulators/np2pi/np2
-$ ./np2 /tmp/hoge.hdi
+$ ./np2 ~/bio_100%.hdi
 
 この辺はシェルスクリプトを書くなりして対処してください。
