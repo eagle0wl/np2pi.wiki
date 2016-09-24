@@ -12,4 +12,5 @@ SDL版でビルドした場合、コマンドライン引数によるディス�
 RetroPieのカスタマイズに興味があるのであれば、私のブログで紹介しています。
 
 RetroPie カテゴリーの記事一覧 - ど～もeagle0wlです（再）
+
 http://eagle0wl.hatenadiary.jp/archive/category/RetroPie
